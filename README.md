@@ -76,6 +76,71 @@
 
 ---
 
+### 🚀 Featured Projects
+
+<p align="center">
+  A selection of projects I've built using modern frontend technologies.
+</p>
+
+<table>
+  <tr>
+    <td width="50%">
+      <h3 align="center">💄 Glamour Shop</h3>
+      <p align="center">
+        <a href="https://glamour-shop-ten.vercel.app/">
+          <img src="https://img.shields.io/badge/Live_Demo-091519?style=for-the-badge&logo=vercel&logoColor=61DAFB" />
+        </a>
+        <a href="https://github.com/malakalmasri76/glamour-shop">
+          <img src="https://img.shields.io/badge/Source_Code-091519?style=for-the-badge&logo=github&logoColor=61DAFB" />
+        </a>
+      </p>
+      <p align="center">
+        A modern full-stack beauty store for skincare, makeup, and beauty tools, featuring product discovery, shopping cart, wishlist, authentication, and admin dashboard.
+      </p>
+      <p align="center">
+        <img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,prisma,postgres" />
+      </p>
+    </td>
+    <td width="50%">
+      <h3 align="center">🍽️ Cava Top</h3>
+      <p align="center">
+        <a href="https://cava-top-app.vercel.app/">
+          <img src="https://img.shields.io/badge/Live_Demo-091519?style=for-the-badge&logo=vercel&logoColor=61DAFB" />
+        </a>
+        <a href="https://github.com/malakalmasri76/cava-top-app">
+          <img src="https://img.shields.io/badge/Source_Code-091519?style=for-the-badge&logo=github&logoColor=61DAFB" />
+        </a>
+      </p>
+      <p align="center">
+        A modern and responsive restaurant menu application with organized food categories, clear pricing, and an intuitive browsing experience.
+      </p>
+      <p align="center">
+        <img src="https://skillicons.dev/icons?i=react,js,vite,html,css" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+      <h3 align="center">🎮 Connect Four</h3>
+      <p align="center">
+        <a href="https://connect-four-phi-flax.vercel.app/">
+          <img src="https://img.shields.io/badge/Live_Demo-091519?style=for-the-badge&logo=vercel&logoColor=61DAFB" />
+        </a>
+        <a href="https://github.com/malakalmasri76/connect-four">
+          <img src="https://img.shields.io/badge/Source_Code-091519?style=for-the-badge&logo=github&logoColor=61DAFB" />
+        </a>
+      </p>
+      <p align="center">
+        An interactive Connect Four game featuring a smart Minimax AI opponent, three game modes, a five-level campaign, animations, sound effects, and progress tracking.
+      </p>
+      <p align="center">
+        <img src="https://skillicons.dev/icons?i=react,ts,vite,css" />
+      </p>
+    </td>
+  </tr>
+</table>
+
+---
 
 ### 📊 GitHub Statistics
 
