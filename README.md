@@ -74,68 +74,49 @@
   <img src="https://skillicons.dev/icons?i=cs,dotnet&theme=dark" alt="Currently learning" />
 </p>
 
+
 ---
 
 ### 🚀 Featured Projects
 
 <p align="center">
-  A selection of projects I've built using modern frontend technologies.
+  A selection of projects I've designed and developed.
 </p>
 
 <table>
   <tr>
-    <td width="50%">
-      <h3 align="center">💄 Glamour Shop</h3>
-      <p align="center">
-        <a href="https://glamour-shop-ten.vercel.app/">
-          <img src="https://img.shields.io/badge/Live_Demo-091519?style=for-the-badge&logo=vercel&logoColor=61DAFB" />
-        </a>
-        <a href="https://github.com/malakalmasri76/glamour-shop">
-          <img src="https://img.shields.io/badge/Source_Code-091519?style=for-the-badge&logo=github&logoColor=61DAFB" />
-        </a>
+    <td width="33%" align="center">
+      <img src="./assets/projects/glamour-shop.png" width="100%" alt="Glamour Shop Preview" />
+      <h3>💄 Glamour Shop</h3>
+      <p>A modern beauty e-commerce experience for skincare, makeup, and beauty products.</p>
+      <p>
+        <img src="https://skillicons.dev/icons?i=nextjs,ts,tailwind" />
       </p>
-      <p align="center">
-        A modern full-stack beauty store for skincare, makeup, and beauty tools, featuring product discovery, shopping cart, wishlist, authentication, and admin dashboard.
-      </p>
-      <p align="center">
-        <img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,prisma,postgres" />
-      </p>
+      <a href="https://glamour-shop-ten.vercel.app/">Live Demo</a>
+      &nbsp;·&nbsp;
+      <a href="https://github.com/malakalmasri76/glamour-shop">Source Code</a>
     </td>
-    <td width="50%">
-      <h3 align="center">🍽️ Cava Top</h3>
-      <p align="center">
-        <a href="https://cava-top-app.vercel.app/">
-          <img src="https://img.shields.io/badge/Live_Demo-091519?style=for-the-badge&logo=vercel&logoColor=61DAFB" />
-        </a>
-        <a href="https://github.com/malakalmasri76/cava-top-app">
-          <img src="https://img.shields.io/badge/Source_Code-091519?style=for-the-badge&logo=github&logoColor=61DAFB" />
-        </a>
+    <td width="33%" align="center">
+      <img src="./assets/projects/cava-top.png" width="100%" alt="Cava Top Preview" />
+      <h3>🍽️ Cava Top</h3>
+      <p>A responsive Arabic restaurant menu with RTL support and organized food categories.</p>
+      <p>
+        <img src="https://skillicons.dev/icons?i=react,vite,css" />
       </p>
-      <p align="center">
-        A modern and responsive restaurant menu application with organized food categories, clear pricing, and an intuitive browsing experience.
-      </p>
-      <p align="center">
-        <img src="https://skillicons.dev/icons?i=react,js,vite,html,css" />
-      </p>
+      <a href="https://cava-top.vercel.app/">Live Demo</a>
+      &nbsp;·&nbsp;
+      <a href="https://github.com/malakalmasri76/cava-top-app">Source Code</a>
     </td>
-  </tr>
-  <tr>
-    <td colspan="2">
-      <h3 align="center">🎮 Connect Four</h3>
-      <p align="center">
-        <a href="https://connect-four-phi-flax.vercel.app/">
-          <img src="https://img.shields.io/badge/Live_Demo-091519?style=for-the-badge&logo=vercel&logoColor=61DAFB" />
-        </a>
-        <a href="https://github.com/malakalmasri76/connect-four">
-          <img src="https://img.shields.io/badge/Source_Code-091519?style=for-the-badge&logo=github&logoColor=61DAFB" />
-        </a>
+    <td width="33%" align="center">
+      <img src="./assets/projects/connect-four.png" width="100%" alt="Connect Four Preview" />
+      <h3>🎮 Connect Four</h3>
+      <p>An interactive strategy game featuring multiple game modes and an AI opponent.</p>
+      <p>
+        <img src="https://skillicons.dev/icons?i=react,ts,vite" />
       </p>
-      <p align="center">
-        An interactive Connect Four game featuring a smart Minimax AI opponent, three game modes, a five-level campaign, animations, sound effects, and progress tracking.
-      </p>
-      <p align="center">
-        <img src="https://skillicons.dev/icons?i=react,ts,vite,css" />
-      </p>
+      <a href="https://connect-four-phi-flax.vercel.app/">Live Demo</a>
+      &nbsp;·&nbsp;
+      <a href="https://github.com/malakalmasri76/connect-four">Source Code</a>
     </td>
   </tr>
 </table>
@@ -155,14 +136,6 @@
 
 <p align="center">
   <img width="55%" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=malakalmasri76&layout=compact&langs_count=8&theme=radical&title_color=61DAFB&text_color=C8E1FF&bg_color=091519&border_color=3a8296&hide_border=false&custom_title=Most%20Used%20Languages" alt="Top Languages" />
-</p>
-
----
-
-### 📈 Contribution Activity
-
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=malakalmasri76&bg_color=091519&color=61DAFB&line=3a8296&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution Graph" />
 </p>
 
 ---
